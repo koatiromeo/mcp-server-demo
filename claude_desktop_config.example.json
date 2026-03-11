@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "demo-mcp-server": {
+      "command": "node",
+      "args": ["/chemin/absolu/vers/mcp-server-demo/dist/index.js"],
+      "env": {
+        "TRANSPORT": "stdio"
+      }
+    }
+  }
+}
